@@ -146,8 +146,8 @@ Este projeto trata conformidade como **requisito técnico**, não como acessóri
 
 | Área | Contato |
 |------|---------|
-| 🛠️ Responsável Técnico | [security@exemplo.org](mailto:security@exemplo.org) |
-| ⚖️ Assuntos Legais / LGPD | [legal@exemplo.org](mailto:legal@exemplo.org) |
+| 🛠️ Responsável Técnico | [maykon_zero@hotmail.com]|
+| ⚖️ Assuntos Legais / LGPD | [maykonlincoln.com](maykon_zero@hotmail.com) |
 
 ---
 
