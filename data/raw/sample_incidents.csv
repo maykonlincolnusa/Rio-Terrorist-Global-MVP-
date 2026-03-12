@@ -1,0 +1,21 @@
+﻿datetime,latitude,longitude,category,description
+2026-01-02T08:15:00,-22.9100,-43.2000,theft,Synthetic report of petty theft in an urban area.
+2026-01-03T12:40:00,-22.9150,-43.2100,robbery,Synthetic robbery record for testing only.
+2026-01-04T19:05:00,-22.9200,-43.2050,fraud,Synthetic fraud incident for pipeline validation.
+2026-01-05T21:30:00,-22.9250,-43.1950,extortion,Synthetic extortion report for analytics.
+2026-01-06T07:50:00,-22.9050,-43.2150,theft,Synthetic incident without real identifiers.
+2026-01-07T16:10:00,-22.9300,-43.2250,violence,Synthetic conflict record for research only.
+2026-01-08T10:25:00,-22.9000,-43.1900,vandalism,Synthetic vandalism record for testing.
+2026-01-09T14:55:00,-22.9400,-43.2300,robbery,Sample record for spatial grouping tests.
+2026-01-10T18:20:00,-22.9120,-43.2200,fraud,Synthetic economic incident record.
+2026-01-11T22:05:00,-22.9180,-43.1980,extortion,Sample incident for time analysis.
+2026-01-12T06:45:00,-22.9220,-43.2120,theft,Synthetic theft event for validation.
+2026-01-13T09:35:00,-22.9260,-43.2060,robbery,Synthetic robbery event for test data.
+2026-01-14T15:10:00,-22.9340,-43.2160,violence,Synthetic record for analysis only.
+2026-01-15T20:55:00,-22.9080,-43.2050,vandalism,Synthetic event with no real persons.
+2026-01-16T11:25:00,-22.9160,-43.1980,fraud,Synthetic financial incident record.
+2026-01-17T13:40:00,-22.9240,-43.2220,theft,Synthetic report for ML prototyping.
+2026-01-18T17:15:00,-22.9320,-43.2100,robbery,Synthetic robbery for hotspot demo.
+2026-01-19T23:05:00,-22.9060,-43.2080,extortion,Sample event for grouping tests.
+2026-01-20T08:55:00,-22.9140,-43.2180,violence,Synthetic urban conflict record.
+2026-01-21T19:35:00,-22.9280,-43.2020,vandalism,Synthetic record for dataset coverage.

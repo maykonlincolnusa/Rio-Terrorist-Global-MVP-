@@ -1,0 +1,11 @@
+﻿id,datetime,lat,lon,type,description
+INC-001,2026-01-05T08:30:00,-22.9100,-43.2000,theft,Relato ficticio de furto em area urbana.
+INC-002,2026-01-06T19:10:00,-22.9150,-43.2100,robbery,Registro simulado de roubo sem vitima real.
+INC-003,2026-01-08T14:45:00,-22.9200,-43.2050,fraud,Indicacao ficticia de fraude documental.
+INC-004,2026-01-10T22:15:00,-22.9250,-43.1950,extortion,Ocorrencia simulada para testes de analise.
+INC-005,2026-01-12T09:05:00,-22.9050,-43.2150,theft,Incidente ficticio para validacao de pipeline.
+INC-006,2026-01-14T16:20:00,-22.9350,-43.2250,drug_trade,Evento simulado sem dados reais.
+INC-007,2026-01-16T07:50:00,-22.9000,-43.1900,violence,Registro ficticio de conflito urbano.
+INC-008,2026-01-18T13:30:00,-22.9400,-43.2300,robbery,Ocorrencia simulada para testes.
+INC-009,2026-01-20T18:00:00,-22.9120,-43.2200,fraud,Evento ficticio para analise economica.
+INC-010,2026-01-22T21:40:00,-22.9180,-43.1980,extortion,Registro ficticio sem identificadores reais.
