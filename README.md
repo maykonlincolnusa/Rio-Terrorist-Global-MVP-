@@ -1,4 +1,4 @@
-# 🌆 Rio-Terrorist-Global (RTG) — MVP
+# 🌆 Rio-Terrorist-Global (RTG) 
 
 > **Inteligência territorial e análise de dados sobre dinâmica social, crime organizado e fatores socioeconômicos em ambientes urbanos.**
 > Este MVP é focado exclusivamente em análise, visualização e pesquisa acadêmica.
